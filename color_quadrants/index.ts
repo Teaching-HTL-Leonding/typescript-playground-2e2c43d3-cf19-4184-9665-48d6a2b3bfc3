@@ -38,7 +38,7 @@ function mouseClicked() {
 
      if(mouseX < width / 2) {
 
-        if (mouseY < height / 2); {
+        if (mouseY < height / 2) {
 
             word = "Orange"  
         } else {
